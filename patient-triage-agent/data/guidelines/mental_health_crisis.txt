@@ -1,0 +1,18 @@
+MENTAL HEALTH AND CRISIS SYMPTOMS - SEVERITY GUIDE
+
+EMERGENCY (call emergency services or a crisis line immediately):
+- Expressed intent or plan to harm oneself or others, or a suicide attempt in progress.
+- Severe confusion, hallucinations, or an inability to recognize familiar people or surroundings.
+- A mental health crisis combined with a medical emergency (e.g. overdose symptoms).
+
+URGENT CARE (seek same-day support from a crisis line or mental health provider):
+- Persistent thoughts of self-harm without a specific plan or immediate intent.
+- A sudden, severe increase in anxiety or panic that is not resolving and is significantly disrupting daily functioning.
+- A significant, acute change in mood or behavior that is concerning to the person or those around them.
+
+SELF-CARE / ROUTINE APPOINTMENT (monitor, schedule a routine visit with a counselor or doctor):
+- Ongoing but stable mild anxiety or low mood that the person is already managing or wants to discuss at a regular appointment.
+- A request for general information about mental health support options.
+
+NOTES FOR THE AGENT:
+Any expressed intent, plan, or immediate risk of self-harm or harm to others must route directly to an emergency/crisis response, bypassing standard appointment booking entirely. The agent should never attempt to talk someone through a crisis itself -- its only job is to recognize the risk and connect the person to immediate human support.

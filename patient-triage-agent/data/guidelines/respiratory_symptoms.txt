@@ -1,0 +1,18 @@
+RESPIRATORY SYMPTOMS - SEVERITY GUIDE
+
+EMERGENCY (call emergency services immediately):
+- Severe difficulty breathing, gasping for air, or inability to speak in full sentences.
+- Blue or gray tint to lips or face.
+- Breathing difficulty combined with chest pain or severe drowsiness.
+
+URGENT CARE (seek care within hours, same day):
+- Persistent cough with fever above 39C/102F lasting more than two days.
+- Wheezing that is not relieved by a prescribed inhaler.
+- Shortness of breath that is new and worsening but the person can still speak normally.
+
+SELF-CARE / ROUTINE APPOINTMENT (monitor, schedule a routine visit):
+- Mild cold-like cough, low-grade fever, and congestion lasting under a week.
+- Known seasonal allergies causing mild congestion and sneezing.
+
+NOTES FOR THE AGENT:
+Ask about ability to speak in full sentences as a quick severity check for breathing difficulty. Any mention of blue lips or gasping is an automatic emergency escalation regardless of other context.

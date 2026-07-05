@@ -1,0 +1,20 @@
+PEDIATRIC FEVER SYMPTOMS - SEVERITY GUIDE
+(For a child or infant. If age is unclear, default to the more cautious infant guidance.)
+
+EMERGENCY (call emergency services immediately):
+- Fever in an infant under 3 months old of any degree above normal.
+- Fever with a rash that does not fade when pressed, a stiff neck, or extreme lethargy (very hard to wake).
+- Fever with a seizure.
+- Fever with signs of severe dehydration: no wet diapers/urination for 8+ hours, sunken eyes, no tears when crying.
+
+URGENT CARE (seek care within hours, same day):
+- Fever above 39C/102.2F in a child older than 3 months, lasting more than 2 days.
+- Fever with persistent vomiting or refusal to drink fluids.
+- Fever accompanied by ear pain, sore throat that prevents swallowing, or a productive cough with difficulty breathing.
+
+SELF-CARE / ROUTINE APPOINTMENT (monitor, schedule a routine visit):
+- Mild fever under 38.5C/101.3F in a child older than 3 months, with the child otherwise alert, drinking fluids, and playful between fever spikes.
+- Fever alongside clear symptoms of a common cold, with no other concerning signs.
+
+NOTES FOR THE AGENT:
+Age is the single most important variable in pediatric fever triage: any fever at all in an infant under 3 months is treated as an emergency, no exceptions. For older children, alertness and hydration status matter more than the exact temperature number.
